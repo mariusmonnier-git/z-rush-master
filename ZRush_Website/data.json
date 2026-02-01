@@ -1,0 +1,40 @@
+{
+    "game": {
+        "title": "Z RUSH",
+        "subtitle": "Survivrez-vous à la nuit ?",
+        "description": "10 Joueurs. Une Forêt. Un Traître.<br>Z Rush est un jeu de déduction sociale où la tension est permanente. Alternez entre le Jour (Enquête) et la Nuit (Infection).",
+        "download_link": "#"
+    },
+    "characters": [
+        {
+            "name": "Le Shérif",
+            "role": "Protecteur",
+            "desc": "Il doit identifier les zombies et les éliminer. Attention aux bavures !",
+            "img": "assets/sherif.png",
+            "stat_force": 80,
+            "stat_stealth": 20
+        },
+        {
+            "name": "Le Villageois",
+            "role": "Survivant",
+            "desc": "Son but : survivre et démasquer les infectés par le vote.",
+            "img": "assets/villageois.png",
+            "stat_force": 10,
+            "stat_stealth": 50
+        },
+        {
+            "name": "Le Zombie",
+            "role": "Infecté",
+            "desc": "Il voit dans le noir. Il doit infecter tout le village discrètement.",
+            "img": "assets/zombie.png",
+            "stat_force": 60,
+            "stat_stealth": 90
+        }
+    ],
+    "music_playlist": [
+        { "title": "Midnight", "file": "assets/Musiques/Midnight.mp3" },
+        { "title": "Nostalgia", "file": "assets/Musiques/Nostalgia.mp3" },
+        { "title": "Mysteries of the Woods", "file": "assets/Musiques/mysteries of the woods.mp3" },
+        { "title": "A New Day", "file": "assets/Musiques/A new day -Extended.mp3" }
+    ]
+}

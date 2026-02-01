@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Z RUSH - Site Officiel</title>
+    <link rel="stylesheet" href="style.css?v=2">
+    <!-- Polices techniques et horreur -->
+    <link href="https://fonts.googleapis.com/css2?family=Creepster&family=Montserrat:wght@400;600;800&family=Rajdhani:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- CONTENEUR DE PARTICULES (Lucioles) -->
+    <div id="fireflies-container"></div>
+
+    <nav class="top-nav">
+        <a href="#" class="nav-logo-container">
+            <img src="assets/logo.png" alt="Z" class="nav-logo-img"> 
+        </a>
+        <ul class="nav-links">
+            <li><a href="#hero">Accueil</a></li>
+            <li><a href="#characters">Survivants</a></li>
+            <li><a href="#team">L'Équipe</a></li>
+            <li><a href="travaux.html">Shop</a></li>
+        </ul>
+        <a href="travaux.html" class="nav-btn">JOUER</a>
+    </nav>
+
+    <header id="hero" class="hero">
+        <div class="hero-content">
+            <!-- Logo principal (Opaque maintenant grâce au CSS) -->
+            <img src="assets/logo.png" alt="Z Rush" class="main-logo">
+            <p id="game-subtitle">Chargement...</p>
+            
+            <a href="travaux.html" class="btn-download">
+                <span class="btn-text">TÉLÉCHARGER LE JEU</span>
+                <span class="btn-sub">Bientôt disponible - Windows / Mac</span>
+            </a>
+        </div>
+        <!-- Flèche de scroll -->
+        <div class="scroll-indicator">⬇</div>
+    </header>
+
+    <main class="dark-content" style="margin-top: 50px;">
+        
+        <!-- SECTION HISTOIRE (Style Dossier Secret) -->
+        <section class="dark-content" style="margin-top: 50px;">
+    <div class="container">
+        <h2>RAPPORT DE MISSION</h2>
+        <div class="story-box" id="game-desc">
+            <!-- Ce contenu sera remplacé par le JS ou peut rester tel quel -->
+            Chargement des données...
+        </div>
+
+        <h2 style="margin-top: 6rem;">Gameplay : Survivre à la Nuit</h2>
+        <div class="story-box">
+            <p>
+                Z Rush est un jeu de déduction sociale multijoueur en 2D où jusqu’à 10 joueurs s’affrontent dans une forêt plongée dans l’obscurité.
+                Deux zombies infiltrés tentent d’infecter les villageois pendant la nuit, tandis que le shérif et le reste du village doivent les démasquer et les éliminer au grand jour.
+            </p>
+            <p>
+                Le gameplay alterne entre phases de <strong>nuit</strong> (45 secondes) et de <strong>jour</strong> (60 secondes).
+                La nuit, les zombies profitent d’un champ de vision réduit pour traquer des victimes isolées et les infecter discrètement.
+                Le jour, les villageois enquêtent, signalent les comportements suspects et guident le shérif grâce à leurs signalements.
+            </p>
+            <p>
+                Chaque rôle possède ses propres forces et contraintes : zombies coordonnés, villageois vulnérables mais nombreux,
+                shérif armé de quelques balles seulement et d’une mini‑map indiquant les signaux.
+                La partie se termine quand tout le village est infecté… ou lorsque les zombies sont définitivement éliminés.
+            </p>
+            <p>
+                Pensé comme un projet étudiant à EPITA, Z Rush vise une expérience courte, intense et accessible,
+                avec des parties de 5 à 15 minutes et une ambiance cartoon horrifique sans être gore.
+            </p>
+        </div>
+    </div>
+</section>
+<section class="dark-content section-fade">
+  <div class="container">
+    <h2>Fiche technique</h2>
+
+    <div class="spec-grid">
+      <div class="spec-card">
+        <h3>Joueurs</h3>
+        <p>Jusqu’à 10 joueurs en simultané.</p>
+      </div>
+
+      <div class="spec-card">
+        <h3>Durée</h3>
+        <p>Parties rapides : 5 à 15 minutes.</p>
+      </div>
+
+      <div class="spec-card">
+        <h3>Cycle</h3>
+        <p>Nuit : 45s • Jour : 60s.</p>
+      </div>
+
+      <div class="spec-card">
+        <h3>Rôles</h3>
+        <p>2 Zombies • 7 Villageois • 1 Shérif.</p>
+      </div>
+
+      <div class="spec-card">
+        <h3>Objectif</h3>
+        <p>Déduction sociale + tension, dans une forêt en vue du dessus.</p>
+      </div>
+
+      <div class="spec-card">
+        <h3>Tech</h3>
+        <p>Python / Pygame, architecture client-serveur.</p>
+      </div>
+    </div>
+
+    <h2 style="margin-top: 6rem;">Règles rapides</h2>
+    <div class="story-box">
+      <p><strong>La nuit</strong>, les zombies infectent : approche-toi, repère une cible isolée, et frappe vite.</p>
+      <p><strong>Le jour</strong>, les villageois enquêtent et signalent : le Shérif reçoit l’info et peut éliminer.</p>
+      <p>Le Shérif a des munitions limitées pendant le jour, et ne peut pas tirer la nuit.</p>
+    </div>
+  </div>
+</section>
+        <!-- SECTION PERSONNAGES -->
+        <section id="characters" class="characters container">
+            <h2>LES SURVIVANTS</h2>
+            <div class="cards-grid" id="cards-container">
+                <!-- JS Généré -->
+            </div>
+        </section>
+
+        <!-- SECTION ÉQUIPE (Carrousel Corrigé) -->
+        <section id="team" class="team-section container">
+            <h2>L'ÉQUIPE</h2>
+            <div class="carousel-container">
+                <button class="carousel-btn prev-btn">❮</button>
+                
+                <div class="carousel-track-container">
+                    <ul class="carousel-track">
+                        <li class="carousel-slide current-slide">
+                            <div class="dev-card"><h3>Loris</h3><p>Chef de Projet & Game Design</p></div>
+                        </li>
+                        <li class="carousel-slide">
+                            <div class="dev-card"><h3>Alban</h3><p>Son & Technique</p></div>
+                        </li>
+                        <li class="carousel-slide">
+                            <div class="dev-card"><h3>Marius</h3><p>Développeur</p></div>
+                        </li>
+                        <li class="carousel-slide">
+                            <div class="dev-card"><h3>Maxime</h3><p>Développeur</p></div>
+                        </li>
+                    </ul>
+                </div>
+
+                <button class="carousel-btn next-btn">❯</button>
+            </div>
+        </section>
+
+        <!-- SECTION MUSIQUE -->
+        <section id="media" class="music-section container">
+            <h2>BANDE ORIGINALE</h2>
+            <div class="spotify-player">
+                <div class="track-list" id="playlist-container"></div>
+                <div class="now-playing">
+                    <div class="album-cover"><div class="note-icon">♫</div></div>
+                    <div class="track-info">
+                        <h3 id="current-track-title">Aucune lecture</h3>
+                        <p>Z Rush OST</p>
+                    </div>
+                    <audio id="audio-player" controls></audio>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p>© 2026 Z Rush Team - Projet Étudiant EPITA</p>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
